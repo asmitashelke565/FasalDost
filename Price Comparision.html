@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>FasalDost - Mandi Price Comparison</title>
+
+    <link rel="stylesheet" href="Price Comparision.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Heading -->
+
+        <h1><img src="images/logo1.png" width="100px" height="100px">Mandi Price Comparison</h1>
+
+
+        <div class="comparison-container">
+
+            <!-- Left Form Section -->
+
+            <div class="form-section">
+
+                <form id="comparisonForm">
+
+                    <!-- Crop Selection -->
+
+                    <div class="form-group">
+
+                        <label for="crop">Crop:</label>
+
+                        <select id="crop" required>
+
+                            <option value="">Select Crop</option>
+
+                            <option value="Wheat">Wheat</option>
+
+                            <option value="Onion">Onion</option>
+
+                            <option value="Tomato">Tomato</option>
+
+                            <option value="Potato">Potato</option>
+
+                            <option value="Rice">Rice</option>
+
+                            <option value="Cotton">Cotton</option>
+
+                            <option value="Maize">Maize</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Location Selection -->
+
+                    <div class="form-group">
+
+                        <label for="location">Location:</label>
+
+                        <select id="location" required>
+
+                            <option value="">Select Location</option>
+
+                            <option value="Pune">Pune</option>
+
+                            <option value="Nashik">Nashik</option>
+
+                            <option value="Solapur">Solapur</option>
+
+                            <option value="Kolhapur">Kolhapur</option>
+
+                            <option value="Satara">Satara</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Compare Button -->
+
+                    <button type="submit" class="compare-btn">
+
+                        <i class="fa-solid fa-scale-balanced"></i>
+
+                        Compare Prices
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Right Comparison Section -->
+
+            <div class="result-section">
+
+                <h2>Price Comparison</h2>
+
+                <div class="comparison-content">
+
+                    <!-- Price Table -->
+
+                    <div class="table-container">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+                                    <th>Market</th>
+                                    <th>Price (₹)</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="priceTable">
+
+                                <tr>
+                                    <td>Pune</td>
+                                    <td>2,150</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Nashik</td>
+                                    <td>2,120</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Solapur</td>
+                                    <td>2,000</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- Bar Chart -->
+
+                    <div class="chart-container">
+
+                        <canvas id="priceChart"></canvas>
+
+                    </div>
+
+                </div>
+
+                <p class="price-note">
+                    Prices shown are illustrative demo values per quintal.
+                </p>
+
+                <p id="comparisonMessage" class="comparison-message"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="Price Comparision.js"></script>
+
+</body>
+
+</html>

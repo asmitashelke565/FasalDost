@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>FasalDost - Crop Recommendation</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="crop recommendation.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Page Heading -->
+
+        <h1><img src="images/logo1.png" width="100px" height="100px">Crop Recommendation</h1>
+
+
+        <div class="recommendation-container">
+
+            <!-- Left Input Section -->
+
+            <div class="input-section">
+
+                <div class="input-group">
+
+                    <label for="soil">Soil Type:</label>
+
+                    <select id="soil">
+
+                        <option>Black Soil</option>
+                        <option>Red Soil</option>
+                        <option>Alluvial Soil</option>
+                        <option>Laterite Soil</option>
+                        <option>Sandy Soil</option>
+                        <option>Clay Soil</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="npk">NPK:</label>
+
+                    <select id="npk">
+
+                        <option>80-40-40</option>
+                        <option>60-30-30</option>
+                        <option>100-50-50</option>
+                        <option>40-20-20</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="ph">pH:</label>
+
+                    <select id="ph">
+
+                        <option value="6.5">6.5</option>
+                        <option value="5.5">5.5</option>
+                        <option value="6.0">6.0</option>
+                        <option value="7.0">7.0</option>
+                        <option value="7.5">7.5</option>
+                        <option value="8.0">8.0</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="temp">Temp:</label>
+
+                    <select id="temp">
+
+                        <option value="28">28°C</option>
+                        <option value="25">25°C</option>
+                        <option value="30">30°C</option>
+                        <option value="32">32°C</option>
+                        <option value="35">35°C</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Recommend Button -->
+
+                <button onclick="recommendCrop()">
+
+                    Recommend Crop
+
+                </button>
+
+            </div>
+
+
+            <!-- Right Result Section -->
+
+            <div class="result-section">
+
+                <h2>Recommended Crops</h2>
+
+                <div class="crop-list" id="cropList">
+
+                    <!-- Cotton -->
+
+                    <div class="crop-card">
+
+                        <img src="images/cotton.jpeg"
+                        alt="Cotton crop">
+
+                        <h3>Cotton</h3>
+
+                    </div>
+
+
+                    <!-- Soybean -->
+
+                    <div class="crop-card">
+
+                        <img src="images/crop rec.jpeg"
+                        alt="Soybean crop">
+
+                        <h3>Soybean</h3>
+
+                    </div>
+
+
+                    <!-- Gram -->
+
+                    <div class="crop-card">
+
+                        <img src="images/crop3.jpeg"
+                        alt="Gram crop">
+
+                        <h3>Gram</h3>
+
+                    </div>
+
+                </div>
+
+                <p id="resultMessage"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="crop recommendation.js"></script>
+
+</body>
+
+</html>

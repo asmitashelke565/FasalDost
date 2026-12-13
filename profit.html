@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FasalDost - Profit Calculator</title>
+    <link rel="stylesheet" href="profit.css">
+</head>
+<body>
+
+<section class="profit-section">
+
+    <h2>14. Profit Calculator</h2>
+
+    <div class="profit-container">
+
+        <!-- Input Form -->
+        <div class="profit-form">
+
+            <div class="form-group">
+                <label for="crop">Crop:</label>
+                <select id="crop">
+                    <option>Wheat</option>
+                    <option>Rice</option>
+                    <option>Tomato</option>
+                    <option>Onion</option>
+                    <option>Cotton</option>
+                    <option>Soybean</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="land">Land Area:</label>
+                <select id="land">
+                    <option value="1">1 Acre</option>
+                    <option value="2" selected>2 Acres</option>
+                    <option value="3">3 Acres</option>
+                    <option value="5">5 Acres</option>
+                    <option value="10">10 Acres</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="cost">Total Cost:</label>
+                <input type="number" id="cost" value="12000" min="0">
+            </div>
+
+            <div class="form-group">
+                <label for="yield">Expected Yield:</label>
+                <input type="number" id="yield" value="20" min="0">
+            </div>
+
+            <div class="form-group">
+                <label for="price">Selling Price:</label>
+                <input type="number" id="price" value="2200" min="0">
+            </div>
+
+            <button onclick="calculateProfit()">
+                Calculate
+            </button>
+
+        </div>
+
+        <!-- Profit Result -->
+        <div class="profit-result">
+
+            <h3>Expected Profit</h3>
+
+            <h1 id="profit">₹ 32,000</h1>
+
+            <div class="chart">
+                <div class="bar" style="height: 25%"></div>
+                <div class="bar" style="height: 35%"></div>
+                <div class="bar" style="height: 45%"></div>
+                <div class="bar" style="height: 55%"></div>
+                <div class="bar" style="height: 65%"></div>
+                <div class="bar" style="height: 78%"></div>
+                <div class="bar" style="height: 90%"></div>
+            </div>
+
+            <p class="result-message" id="message">
+                Your estimated farming profit
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="profit.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7ef;
+    padding: 25px;
+}
+
+.reports-section {
+    width: 100%;
+    background: #ffffff;
+    border: 3px solid #b5d0a5;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.section-heading {
+    background: #075426;
+    color: white;
+    padding: 20px 25px;
+    font-size: 28px;
+}
+
+.reports-container {
+    padding: 20px 30px;
+}
+
+/* Tabs */
+
+.tabs {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.tab {
+    background: none;
+    border: none;
+    padding: 15px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #52665d;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tab:hover {
+    color: #087b37;
+}
+
+.tab.active {
+    color: #075426;
+    border-bottom: 4px solid #087b37;
+}
+
+/* Report Items */
+
+.report-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 5px;
+    border-bottom: 1px solid #e3e8df;
+}
+
+.report-item img {
+    width: 105px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.report-item h3 {
+    flex: 1;
+    font-size: 21px;
+    color: #173d2a;
+}
+
+.date {
+    width: 180px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #40554a;
+    text-align: center;
+}
+
+.download-btn {
+    background: #0878ae;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #055c86;
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+
+@media(max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .reports-container {
+        padding: 12px;
+    }
+
+    .tabs {
+        gap: 5px;
+        overflow-x: auto;
+    }
+
+    .tab {
+        font-size: 14px;
+        padding: 12px 10px;
+        white-space: nowrap;
+    }
+
+    .report-item {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .report-item img {
+        width: 75px;
+        height: 70px;
+    }
+
+    .report-item h3 {
+        font-size: 16px;
+        min-width: 150px;
+    }
+
+    .date {
+        width: auto;
+        font-size: 14px;
+    }
+
+    .download-btn {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+}

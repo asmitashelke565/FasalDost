@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>FasalDost - Weather Dashboard</title>
+
+    <!-- CSS Linking -->
+    <link rel="stylesheet" href="weather.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Page Heading -->
+
+        <h1><img src="images/logo1.png" width="100px" height="100px"> Weather Dashboard</h1>
+
+
+        <div class="weather-container">
+
+            <!-- Left Weather Section -->
+
+            <div class="weather-left">
+
+                <!-- Current Weather -->
+
+                <div class="current-weather">
+
+                    <div class="weather-icon">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+
+                    <div class="temperature">
+
+                        <h2 id="temperature">32°C</h2>
+
+                        <h3 id="condition">Sunny</h3>
+
+                    </div>
+
+
+                    <!-- Weather Details -->
+
+                    <div class="weather-details">
+
+                        <p>
+                            <i class="fa-solid fa-droplet"></i>
+                            <strong>Humidity:</strong>
+                            <span id="humidity">65%</span>
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-cloud-rain"></i>
+                            <strong>Rainfall:</strong>
+                            <span id="rainfall">0 mm</span>
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-wind"></i>
+                            <strong>Wind:</strong>
+                            <span id="wind">12 km/h</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Five Day Forecast -->
+
+                <div class="forecast-container">
+
+                    <div class="forecast-card">
+
+                        <h3>Mon</h3>
+
+                        <i class="fa-solid fa-sun sunny"></i>
+
+                        <h2>32°</h2>
+
+                    </div>
+
+
+                    <div class="forecast-card">
+
+                        <h3>Tue</h3>
+
+                        <i class="fa-solid fa-sun sunny"></i>
+
+                        <h2>31°</h2>
+
+                    </div>
+
+
+                    <div class="forecast-card">
+
+                        <h3>Wed</h3>
+
+                        <i class="fa-solid fa-cloud-sun cloudy"></i>
+
+                        <h2>30°</h2>
+
+                    </div>
+
+
+                    <div class="forecast-card">
+
+                        <h3>Thu</h3>
+
+                        <i class="fa-solid fa-cloud-rain rainy"></i>
+
+                        <h2>29°</h2>
+
+                    </div>
+
+
+                    <div class="forecast-card">
+
+                        <h3>Fri</h3>
+
+                        <i class="fa-solid fa-sun sunny"></i>
+
+                        <h2>31°</h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Weather Alerts -->
+
+            <div class="alerts-section">
+
+                <h2>Weather Alerts</h2>
+
+                <div class="alert-content">
+
+                    <i class="fa-solid fa-seedling"></i>
+
+                    <h3 id="alertMessage">
+                        No alerts today!
+                    </h3>
+
+                    <p>
+                        Weather conditions are suitable
+                        for normal farming activities.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript Linking -->
+
+    <script src="weather.js"></script>
+
+</body>
+
+</html>

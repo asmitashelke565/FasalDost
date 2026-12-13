@@ -1,0 +1,520 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FasalDost - Farmer Dashboard</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="dashboard.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="main_box">
+
+        <!-- Sidebar Toggle -->
+        <input type="checkbox" id="check">
+
+        <!-- Hamburger Button -->
+        <div class="btn_one">
+            <label for="check">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar_menu">
+
+            <!-- Logo -->
+            <div class="logo">
+                <img src="images/logo1.png" alt="FasalDost Logo">
+            </div>
+
+            <!-- Close Button -->
+            <div class="btn_two">
+                <label for="check">
+                    <i class="fa-solid fa-xmark"></i>
+                </label>
+            </div>
+
+            <!-- Sidebar Navigation -->
+            <div class="menu">
+                <ul>
+
+                    <li>
+                        <i class="fa-solid fa-house"></i>
+                        <a href="Dashboard.html">Dashboard</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-leaf"></i>
+                        <a href="Disease Detection.html">Disease Detection</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-leaf"></i>
+                        <a href="Disease Prediction.html">Disease Prediction</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                        <a href="Price Prediction.html">Price Prediction</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                        <a href="Price Comparision.html">Price Comparision</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-user"></i>
+                        <a href="crop recommendation.html">Crop Recommendation</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-cloud-sun"></i>
+                        <a href="Weather.html">Weather</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-tractor"></i>
+                        <a href="myfarm.html">My Farm</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-file-lines"></i>
+                        <a href="reports.html">Reports</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-bell"></i>
+                        <a href="Dashboard.html">Notifications</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                        <a href="assistant.html">AI Assistant</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                        <a href="admin.html">Admin</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-user"></i>
+                        <a href="#">Profile</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        <a href="index.html">Logout</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+
+
+        <!-- Main Dashboard Content -->
+        <main class="main-content">
+
+            <!-- Dashboard Header -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Welcome, Kisan!</h1>
+                    <p>Let's grow smarter together 🌱</p>
+                </div>
+
+                <div class="profile-avatar">
+                    👨‍🌾
+                </div>
+
+            </header>
+
+
+            <!-- Feature Cards -->
+            <section class="feature-grid">
+
+                <div class="feature-card disease">
+                    <div class="icon">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+
+                    <h3><a href="Disease Detection.html" alt="disease detection">Disease Detection</a></h3>
+                </div>
+
+
+                <div class="feature-card price">
+                    <div class="icon">
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                    </div>
+
+                    <h3><a href="Price Prediction.html" alt="Price Prediction">Price Prediction</a></h3>
+                </div>
+
+
+                <div class="feature-card weather">
+                    <div class="icon">
+                        <i class="fa-solid fa-cloud-sun"></i>
+                    </div>
+
+                    <h3><a href="Weather.html"> Update</a></h3>
+                </div>
+
+
+                <div class="feature-card crop">
+                    <div class="icon">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+
+                    <h3><a href="crop recommendation.html"> Crop Recommendation</a></h3>
+                </div>
+
+            </section>
+
+
+            <!-- Bottom Dashboard Section -->
+            <section class="bottom-grid">
+
+                <!-- Recent Activity -->
+                <div class="card activity-card">
+
+                    <h3>Recent Activity</h3>
+
+                    <div class="activity-item">
+
+                        <span class="tomato">🍅</span>
+
+                        <div>
+                            <strong>Tomato Leaf Blight</strong>
+                            <small>2 hours ago</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Weather Information -->
+                <div class="card weather-card">
+
+                    <div class="weather-info">
+
+                        <h3>Pune</h3>
+
+                        <h2>28°C</h2>
+
+                        <p>Partly Cloudy</p>
+
+                    </div>
+
+                    <div class="weather-icon">
+                        🌤️
+                    </div>
+
+                </div>
+
+            </section>
+
+
+<section class="schemes-section" id="schemes">
+
+    <h2>  Government Schemes</h2>
+
+    <div class="schemes-container">
+
+        <!-- Scheme 1 -->
+        <div class="scheme-card">
+
+            <img src="images/pm-kissan.jpeg" alt="PM Kisan">
+
+            <div class="scheme-info">
+                <h3>PM-KISAN Samman Nidhi Yojana</h3>
+                <p>Financial Support to Farmers</p>
+            </div>
+
+            <a href="https://pmkisan.gov.in/"
+               target="_blank" class="scheme-btn">
+                View Details
+            </a>
+
+        </div>
+
+
+        <!-- Scheme 2 -->
+        <div class="scheme-card">
+
+            <img src="images/crop-insuarance.jpeg" alt="Crop Insurance">
+
+            <div class="scheme-info">
+                <h3>Pradhan Mantri Fasal Bima Yojana</h3>
+                <p>Crop Insurance Scheme</p>
+            </div>
+
+            <a href="https://pmfby.gov.in/"
+               target="_blank" class="scheme-btn">
+                View Details
+            </a>
+
+        </div>
+
+
+        <!-- Scheme 3 -->
+        <div class="scheme-card">
+
+            <img src="images/soil-health.jpeg" alt="Soil Health">
+
+            <div class="scheme-info">
+                <h3>Soil Health Card Scheme</h3>
+                <p>Soil Testing & Health Card</p>
+            </div>
+
+            <a href="https://soilhealth.dac.gov.in/"
+               target="_blank" class="scheme-btn">
+                View Details
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="history-section" id="disease-history">
+
+    <h2>   Disease Detection History</h2>
+
+    <div class="history-container">
+
+        <table class="history-table">
+
+            <thead>
+                <tr>
+                    <th>Image</th>
+                    <th>Crop</th>
+                    <th>Disease</th>
+                    <th>Date</th>
+                    <th>Report</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>
+                        <img src="images/tomato-disease.jpeg"
+                             alt="Tomato Late Blight">
+                    </td>
+
+                    <td>Tomato</td>
+                    <td>Late Blight</td>
+                    <td>12-12-2026</td>
+
+                    <td>
+                        <a href="#" class="view-btn"
+                           onclick="viewReport('Tomato', 'Late Blight', '12-12-2026')">
+                            View
+                        </a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img src="images/potato-disease.jpeg"
+                             alt="Potato Early Blight">
+                    </td>
+
+                    <td>Potato</td>
+                    <td>Early Blight</td>
+                    <td>10-12-2026</td>
+
+                    <td>
+                        <a href="#" class="view-btn"
+                           onclick="viewReport('Potato', 'Early Blight', '10-12-2026')">
+                            View
+                        </a>
+                    </td>
+                </tr>
+
+                <!-- Record 3 -->
+                <tr>
+                    <td>
+                        <img src="images/cotton-disease.jpeg"
+                             alt="Cotton Leaf Spot">
+                    </td>
+
+                    <td>Cotton</td>
+                    <td>Leaf Spot</td>
+                    <td>08-12-2026</td>
+
+                    <td>
+                        <a href="#" class="view-btn"
+                           onclick="viewReport('Cotton', 'Leaf Spot', '08-12-2026')">
+                            View
+                        </a>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+<section class="notifications-section" id="notifications">
+
+    <div class="section-header">
+        <h2>  Notifications</h2>
+    </div>
+
+    <div class="notifications-container">
+
+        <div class="notification-item unread">
+            <span class="unread-dot"></span>
+            <div class="notification-icon rain">🔔</div>
+            <div class="notification-content">
+                <h3>Heavy Rain Alert - Protect your crops</h3>
+            </div>
+            <span class="notification-time">2h ago</span>
+        </div>
+
+        <div class="notification-item unread">
+            <span class="unread-dot"></span>
+            <div class="notification-icon price">🌞</div>
+            <div class="notification-content">
+                <h3>Tomato Price Increased in Pune</h3>
+            </div>
+            <span class="notification-time">4h ago</span>
+        </div>
+
+        <div class="notification-item unread">
+            <span class="unread-dot"></span>
+            <div class="notification-icon disease">🔔</div>
+            <div class="notification-content">
+                <h3>Disease Alert: Late Blight in Tomato</h3>
+            </div>
+            <span class="notification-time">14 ago</span>
+        </div>
+
+        <div class="notification-item">
+            <span class="unread-dot"></span>
+            <div class="notification-icon scheme">🌟</div>
+            <div class="notification-content">
+                <h3>New Scheme Announced</h3>
+            </div>
+            <span class="notification-time">20 ago</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="profile-settings" id="profile">
+
+    <div class="profile-header">
+        <h2>   User Profile and Settings</h2>
+    </div>
+
+    <div class="profile-container">
+
+        <!-- Left Profile Section -->
+        <div class="profile-left">
+
+            <div class="profile-info">
+
+                <div class="profile-image">
+                    <img src="images/images.jpg"
+                         alt="Farmer Profile">
+                </div>
+
+                <div class="profile-details">
+                    <h2 id="userName">Asmita Shelke</h2>
+                    <p>Farmer</p>
+                </div>
+
+            </div>
+
+            <div class="profile-buttons">
+
+                <button class="profile-btn" id="editProfile">
+                    Edit Profile
+                </button>
+
+                <button class="profile-btn" id="changePassword">
+                    Change Password
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Right Preferences Section -->
+        <div class="preferences">
+
+            <h2>Preferences</h2>
+
+            <div class="setting-item">
+                <label for="emailToggle">Email Notifications</label>
+                <label class="switch">
+                    <input type="checkbox" id="emailToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="setting-item">
+                <label for="smsToggle">SMS Notifications</label>
+                <label class="switch">
+                    <input type="checkbox" id="smsToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="setting-item">
+                <label for="languageToggle">Marathi Language</label>
+                <label class="switch">
+                    <input type="checkbox" id="languageToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+
+    </main>
+
+    </div>
+
+</body>
+
+</html>

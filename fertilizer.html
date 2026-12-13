@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>FasalDost - Fertilizer Recommendation</title>
+
+    <!-- CSS Linking -->
+    <link rel="stylesheet" href="fertilizer.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Heading -->
+
+        <h1>11. Fertilizer Recommendation</h1>
+
+
+        <div class="fertilizer-container">
+
+            <!-- Left Input Section -->
+
+            <div class="input-section">
+
+                <div class="input-group">
+
+                    <label for="crop">Crop:</label>
+
+                    <select id="crop">
+
+                        <option value="Rice">Rice</option>
+                        <option value="Wheat">Wheat</option>
+                        <option value="Cotton">Cotton</option>
+                        <option value="Soybean">Soybean</option>
+                        <option value="Sugarcane">Sugarcane</option>
+                        <option value="Maize">Maize</option>
+                        <option value="Gram">Gram</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="npk">NPK:</label>
+
+                    <select id="npk">
+
+                        <option value="60-30-30">60-30-30</option>
+                        <option value="80-40-40">80-40-40</option>
+                        <option value="100-50-50">100-50-50</option>
+                        <option value="40-20-20">40-20-20</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Recommendation Button -->
+
+                <button onclick="getFertilizer()">
+
+                    Get Recommendation
+
+                </button>
+
+            </div>
+
+
+            <!-- Right Result Section -->
+
+            <div class="result-section">
+
+                <h2>Suggested Fertilizer</h2>
+
+                <h3 id="fertilizerName">
+                    Urea + DAP
+                </h3>
+
+                <p id="application">
+                    Application: 2-3 bags/acre
+                </p>
+
+
+                <!-- Crop Image -->
+
+                <div class="crop-image">
+
+                    <img src="images/rice-field.jpg"
+                    alt="Green rice crop field">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript Linking -->
+
+    <script src="fertilizer.js"></script>
+
+</body>
+
+</html>

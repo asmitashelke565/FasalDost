@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Reports - FasalDost</title>
+    <link rel="stylesheet" href="reports.css">
+</head>
+<body>
+
+<section class="reports-section">
+
+    <h2 class="section-heading">   My Reports</h2>
+
+    <div class="reports-container">
+
+        <div class="tabs">
+            <button class="tab active" data-category="all">
+                All Reports
+            </button>
+
+            <button class="tab" data-category="detection">
+                Detection
+            </button>
+
+            <button class="tab" data-category="prediction">
+                Prediction
+            </button>
+
+            <button class="tab" data-category="price">
+                Price
+            </button>
+        </div>
+
+        <!-- Reports List -->
+        <div class="reports-list" id="reportsList">
+
+            <!-- Detection Report -->
+            <div class="report-item" data-category="detection">
+
+                <img src="images/leaf.jpeg" alt="Leaf Disease">
+
+                <h3>Leaf Disease Report</h3>
+
+                <span class="date">12-12-2026</span>
+
+                <button class="download-btn"
+                    onclick="downloadReport('Leaf Disease Report',
+                    'Detection','12-12-2026')">
+                    Download
+                </button>
+
+            </div>
+
+            <!-- Price Report -->
+            <div class="report-item" data-category="price">
+
+                <img src="images/crop-insuarance.jpeg" alt="Crop Price">
+
+                <h3>Price Prediction Report</h3>
+
+                <span class="date">10-12-2026</span>
+
+                <button class="download-btn"
+                    onclick="downloadReport('Price Prediction Report',
+                    'Price','10-12-2026')">
+                    Download
+                </button>
+
+            </div>
+
+            <!-- Risk Report -->
+            <div class="report-item" data-category="prediction">
+
+                <img src="images/risk-analysis.jpg" alt="Risk Analysis">
+
+                <h3>Risk Analysis Report</h3>
+
+                <span class="date">08-12-2026</span>
+
+                <button class="download-btn"
+                    onclick="downloadReport('Risk Analysis Report',
+                    'Prediction','08-12-2026')">
+                    Download
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="reports.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>FasalDost - Disease Risk Prediction</title>
+
+    <link rel="stylesheet" href="Disease Prediction.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Page Heading -->
+        
+        <h1><img src="images/logo1.png" alt="logo" width="100px" height="100px"> Disease Risk Prediction</h1>
+
+
+        <div class="prediction-container">
+
+            <!-- Left Form Section -->
+
+            <div class="form-section">
+
+                <form id="riskForm">
+
+                    <!-- Crop Type -->
+
+                    <div class="form-group">
+
+                        <label for="crop">Crop Type:</label>
+
+                        <select id="crop" required>
+
+                            <option value="">Select Crop</option>
+                            <option>Tomato</option>
+                            <option>Potato</option>
+                            <option>Rice</option>
+                            <option>Wheat</option>
+                            <option>Cotton</option>
+                            <option>Maize</option>
+                            <option>Apple</option>
+                            <option>Grape</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Symptoms -->
+
+                    <div class="form-group">
+
+                        <label for="symptoms">Symptoms:</label>
+
+                        <select id="symptoms" required>
+
+                            <option value="">Select Symptoms</option>
+                            <option value="leaf-spots">Leaf Spots</option>
+                            <option value="yellowing">Yellowing Leaves</option>
+                            <option value="wilting">Wilting</option>
+                            <option value="mold">Mold Growth</option>
+                            <option value="none">No Visible Symptoms</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Temperature -->
+
+                    <div class="form-group">
+
+                        <label for="temperature">
+                            Temperature (°C):
+                        </label>
+
+                        <input type="number"
+                        id="temperature"
+                        placeholder="Enter temperature"
+                        min="-10"
+                        max="60"
+                        step="0.1"
+                        required>
+
+                    </div>
+
+
+                    <!-- Humidity -->
+
+                    <div class="form-group">
+
+                        <label for="humidity">
+                            Humidity (%):
+                        </label>
+
+                        <input type="number"
+                        id="humidity"
+                        placeholder="Enter humidity"
+                        min="0"
+                        max="100"
+                        required>
+
+                    </div>
+
+
+                    <!-- Rainfall -->
+
+                    <div class="form-group">
+
+                        <label for="rainfall">
+                            Rainfall (mm):
+                        </label>
+
+                        <input type="number"
+                        id="rainfall"
+                        placeholder="Enter rainfall"
+                        min="0"
+                        step="0.1"
+                        required>
+
+                    </div>
+
+
+                    <!-- Predict Button -->
+
+                    <button type="submit" class="predict-btn">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        Predict Risk
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Right Result Section -->
+
+            <div class="result-section">
+
+                <h2>Risk Level</h2>
+
+                <h3 id="riskLevel">Waiting...</h3>
+
+                <p class="percentage" id="riskPercentage">
+                    -- %
+                </p>
+
+                <!-- Leaf Image -->
+
+                <div class="leaf-image">
+
+                    <img src="images/leaf.jpeg"
+                    alt="Diseased Plant Leaf">
+
+                    <span class="warning-icon">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </span>
+
+                </div>
+
+                <p class="result-message" id="resultMessage">
+                    Enter crop details to predict disease risk.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        const form = document.getElementById("riskForm");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const crop = document.getElementById("crop").value;
+
+            const symptoms = document.getElementById("symptoms").value;
+
+            const temperature = Number(
+                document.getElementById("temperature").value
+            );
+
+            const humidity = Number(
+                document.getElementById("humidity").value
+            );
+
+            const rainfall = Number(
+                document.getElementById("rainfall").value
+            );
+
+
+            // Demo risk scoring
+
+            let score = 0;
+
+            if (symptoms === "leaf-spots") score += 35;
+            if (symptoms === "yellowing") score += 25;
+            if (symptoms === "wilting") score += 30;
+            if (symptoms === "mold") score += 35;
+
+            if (humidity >= 70) score += 20;
+            if (temperature >= 30) score += 15;
+            if (rainfall >= 10) score += 15;
+
+            score = Math.min(score, 100);
+
+
+            // Risk Classification
+
+            let level;
+            let message;
+
+            if (score >= 60) {
+
+                level = "High Risk";
+                message = "High disease risk. Inspect your crop and take preventive measures.";
+
+            }
+
+            else if (score >= 30) {
+
+                level = "Medium Risk";
+                message = "Moderate disease risk. Monitor your crops regularly.";
+
+            }
+
+            else {
+
+                level = "Low Risk";
+                message = "Low disease risk. Continue regular crop monitoring.";
+
+            }
+
+
+            // Display Result
+
+            document.getElementById("riskLevel").textContent = level;
+
+            document.getElementById("riskPercentage").textContent =
+                score + "%";
+
+            document.getElementById("resultMessage").textContent =
+                message;
+
+            const result = document.getElementById("riskLevel");
+
+            result.className = "";
+
+            if (score >= 60) {
+                result.classList.add("high");
+            }
+
+            else if (score >= 30) {
+                result.classList.add("medium");
+            }
+
+            else {
+                result.classList.add("low");
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

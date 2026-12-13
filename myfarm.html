@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FasalDost - My Farm</title>
+    <link rel="stylesheet" href="myfarm.css">
+</head>
+<body>
+
+<section class="farm-section">
+
+    <h2> My Farm</h2>
+
+    <div class="farm-container">
+
+        <!-- Farm Image -->
+        <div class="farm-image">
+            <img src="images/rice-field.jpeg" alt="Green Farm">
+        </div>
+
+        <!-- Farm Details -->
+        <div class="farm-details">
+
+            <h3>My Farm Details</h3>
+
+            <div class="details-table">
+
+                <div class="detail-row">
+                    <span>Land Area:</span>
+                    <strong id="land">5 Acres</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Soil Type:</span>
+                    <strong id="soil">Black Soil</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Crops:</span>
+                    <strong id="crops">Tomato, Wheat</strong>
+                </div>
+
+            </div>
+
+            <button class="update-btn" onclick="updateFarm()">
+                Update Details
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="myfarm.js"></script>
+
+</body>
+</html>

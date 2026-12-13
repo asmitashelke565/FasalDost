@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7ef;
+    padding: 25px;
+}
+
+/* Main Section */
+
+.farm-section {
+    width: 100%;
+    background: white;
+    border: 2px solid #b6c9ac;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* Heading */
+
+.farm-section h2 {
+    background: #07552b;
+    color: white;
+    padding: 18px 25px;
+    font-size: 28px;
+}
+
+/* Main Container */
+
+.farm-container {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 30px;
+}
+
+/* Farm Image */
+
+.farm-image {
+    width: 35%;
+}
+
+.farm-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Details */
+
+.farm-details {
+    width: 65%;
+}
+
+.farm-details h3 {
+    color: #174b31;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Details Table */
+
+.details-table {
+    border: 1px solid #d8dfd3;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    min-height: 75px;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row span,
+.detail-row strong {
+    width: 50%;
+    padding: 20px;
+    font-size: 20px;
+}
+
+.detail-row span {
+    color: #41634e;
+}
+
+.detail-row strong {
+    color: #344b3b;
+    border-left: 1px solid #ddd;
+}
+
+/* Update Button */
+
+.update-btn {
+    display: block;
+    margin: 25px 0 0 auto;
+    padding: 16px 45px;
+    background: #087a32;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.update-btn:hover {
+    background: #045522;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .farm-container {
+        flex-direction: column;
+    }
+
+    .farm-image,
+    .farm-details {
+        width: 100%;
+    }
+
+    .farm-image img {
+        height: 250px;
+    }
+
+    .farm-details h3 {
+        font-size: 23px;
+    }
+
+    .detail-row span,
+    .detail-row strong {
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .farm-section h2 {
+        font-size: 22px;
+    }
+}

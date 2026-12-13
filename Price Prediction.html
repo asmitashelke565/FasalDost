@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>FasalDost - Crop Price Prediction</title>
+
+    <link rel="stylesheet" href="Price Prediction.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Page Heading -->
+
+        <h1><img src="images/logo1.png" width="100px" height="100px">Crop Price Prediction</h1>
+
+
+        <div class="prediction-container">
+
+            <!-- Left Form Section -->
+
+            <div class="form-section">
+
+                <form id="priceForm">
+
+                    <!-- Crop -->
+
+                    <div class="form-group">
+
+                        <label for="crop">Crop:</label>
+
+                        <select id="crop" required>
+
+                            <option value="">Select Crop</option>
+
+                            <option value="Onion">Onion</option>
+
+                            <option value="Tomato">Tomato</option>
+
+                            <option value="Potato">Potato</option>
+
+                            <option value="Wheat">Wheat</option>
+
+                            <option value="Rice">Rice</option>
+
+                            <option value="Cotton">Cotton</option>
+
+                            <option value="Maize">Maize</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- State -->
+
+                    <div class="form-group">
+
+                        <label for="state">State:</label>
+
+                        <select id="state" required>
+
+                            <option value="">Select State</option>
+
+                            <option value="Maharashtra">Maharashtra</option>
+
+                            <option value="Gujarat">Gujarat</option>
+
+                            <option value="Karnataka">Karnataka</option>
+
+                            <option value="Madhya Pradesh">Madhya Pradesh</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- District -->
+
+                    <div class="form-group">
+
+                        <label for="district">District:</label>
+
+                        <select id="district" required>
+
+                            <option value="">Select District</option>
+                            <option value="">Pune</option>
+                            <option value="">Mumbai</option>
+                            <option value="">Nashik</option>
+                            <option value="">Nagpur</option>
+                            <option value="">Ahilyanagar</option>
+                            <option value="">Jalna</option>
+                            <option value="">Jalgaon</option>
+                            <option value="">Nanded</option>
+                            <option value="">Parbhani</option>
+                            <option value="">Solapur</option>
+                            <option value="">Satara</option>
+                            <option value="">Sangli</option>
+                            <option value="">Buldhana</option>
+                            <option value="">Chandrapur</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Market -->
+
+                    <div class="form-group">
+
+                        <label for="market">Market:</label>
+
+                        <select id="market" required>
+
+                            <option value="">Select Market</option>
+                            <option value="">Pune</option>
+                            <option value="">Mumbai</option>
+                            <option value="">Nashik</option>
+                            <option value="">Nagpur</option>
+                            <option value="">Ahilyanagar</option>
+                            <option value="">Jalna</option>
+                            <option value="">Jalgaon</option>
+                            <option value="">Nanded</option>
+                            <option value="">Parbhani</option>
+                            <option value="">Solapur</option>
+                            <option value="">Satara</option>
+                            <option value="">Sangli</option>
+                            <option value="">Buldhana</option>
+                            <option value="">Chandrapur</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Predict Button -->
+
+                    <button type="submit" class="predict-btn">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        Predict Price
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Right Result Section -->
+
+            <div class="result-section">
+
+                <h2>Estimated Price</h2>
+
+                <h3 id="estimatedPrice">₹ -- / Qt</h3>
+
+                <p class="price-note">
+                    Estimated market price per quintal
+                </p>
+
+                <!-- Chart -->
+
+                <div class="chart-container">
+
+                    <canvas id="priceChart"></canvas>
+
+                </div>
+
+                <p id="resultMessage" class="result-message">
+                    Select crop and market details to predict price.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="Price Prediction.js"></script>
+
+</body>
+</html>

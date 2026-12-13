@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>FasalDost - Plant Disease Detection</title>
+
+    <link rel="stylesheet" href="Disease Detection.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Main Container -->
+
+    <div class="main-container">
+        <h1><img src="images/logo1.png" alt="logo" width="100px" height="100px">
+        Plant Disease Detection</h1>
+
+        <div class="detection-container">
+
+            <!-- Left Section -->
+
+            <div class="upload-section">
+
+                <!-- Upload Box -->
+
+                <div class="upload-box" id="uploadBox">
+
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                    <h3>Drag & Drop a leaf image here</h3>
+
+                    <p>or</p>
+
+                    <label for="leafImage" class="choose-btn">
+                        Choose File
+                    </label>
+
+                    <input type="file"
+                    id="leafImage"
+                    accept="image/*"
+                    hidden>
+
+                    <p class="file-name" id="fileName">
+                        No file chosen
+                    </p>
+
+                </div>
+
+
+                <!-- Crop Selection -->
+
+                <div class="crop-selection">
+
+                    <label for="crop">Select Crop:</label>
+
+                    <select id="crop">
+
+                        <option value="">Select Crop</option>
+
+                        <option>Tomato</option>
+
+                        <option>Potato</option>
+
+                        <option>Apple</option>
+
+                        <option>Grape</option>
+
+                        <option>Rice</option>
+
+                        <option>Maize</option>
+
+                        <option>Chilli</option>
+
+                        <option>Cotton</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Detect Button -->
+
+                <button class="detect-btn" id="detectBtn">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    Detect Disease
+
+                </button>
+
+
+                <!-- Result Section -->
+
+                <div class="result-box" id="resultBox">
+
+                    <h3>Detection Result</h3>
+
+                    <p id="resultText">
+                        Upload a leaf image to detect disease.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Image Section -->
+
+            <div class="preview-section">
+
+                <img
+                id="previewImage"
+                src="images/leaf.jpeg"
+                alt="Plant Leaf Preview">
+
+                <p>Leaf Image Preview</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript for Image Preview -->
+
+    <script>
+
+        const uploadBox = document.getElementById("uploadBox");
+
+        const leafImage = document.getElementById("leafImage");
+
+        const previewImage = document.getElementById("previewImage");
+
+        const fileName = document.getElementById("fileName");
+
+
+        // Choose Image
+
+        leafImage.addEventListener("change", function() {
+
+            showImage(this.files[0]);
+
+        });
+
+
+        // Display Image
+
+        function showImage(file) {
+
+            if (!file) return;
+
+            if (!file.type.startsWith("image/")) {
+
+                alert("Please select a valid image!");
+
+                return;
+
+            }
+
+            const reader = new FileReader();
+
+            reader.onload = function(e) {
+
+                previewImage.src = e.target.result;
+
+            };
+
+            reader.readAsDataURL(file);
+
+            fileName.textContent = file.name;
+
+        }
+
+
+        // Drag Over
+
+        uploadBox.addEventListener("dragover", function(e) {
+
+            e.preventDefault();
+
+            uploadBox.classList.add("active");
+
+        });
+
+
+        // Drag Leave
+
+        uploadBox.addEventListener("dragleave", function() {
+
+            uploadBox.classList.remove("active");
+
+        });
+
+
+        // Drop Image
+
+        uploadBox.addEventListener("drop", function(e) {
+
+            e.preventDefault();
+
+            uploadBox.classList.remove("active");
+
+            const file = e.dataTransfer.files[0];
+
+            showImage(file);
+
+        });
+
+
+        // Detect Disease Button
+
+        document.getElementById("detectBtn").addEventListener("click", function() {
+
+            const crop = document.getElementById("crop").value;
+
+            if (!leafImage.files.length && fileName.textContent === "No file chosen") {
+
+                alert("Please upload a leaf image first!");
+
+                return;
+
+            }
+
+            if (crop === "") {
+
+                alert("Please select a crop!");
+
+                return;
+
+            }
+
+            document.getElementById("resultText").textContent =
+            "Image uploaded successfully! Connect your AI model to identify the disease.";
+
+        });
+
+    </script>
+
+</body>
+</html>

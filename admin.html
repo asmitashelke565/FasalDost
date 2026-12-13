@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FasalDost - Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2><i class="fa-solid fa-leaf"></i> FasalDost</h2>
+
+        <div class="admin-menu">
+
+            <a href="#" class="active">
+                <i class="fa-solid fa-house"></i> Admin Panel
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-users"></i> Users
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-database"></i> Datasets
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-chart-line"></i> Analytics
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-file-lines"></i> Schemes
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Welcome to FasalDost Administration Panel</p>
+            </div>
+
+            <div class="admin-profile">
+                <i class="fa-solid fa-user-circle"></i>
+                <span>Admin</span>
+            </div>
+        </header>
+
+
+        <!-- Statistics Cards -->
+        <section class="stats">
+
+            <div class="stat-card farmers">
+                <div>
+                    <h3>Total Farmers</h3>
+                    <h1>12,580</h1>
+                </div>
+                <i class="fa-solid fa-users"></i>
+            </div>
+
+            <div class="stat-card detections">
+                <div>
+                    <h3>Detections</h3>
+                    <h1>8,240</h1>
+                </div>
+                <i class="fa-solid fa-microscope"></i>
+            </div>
+
+            <div class="stat-card predictions">
+                <div>
+                    <h3>Predictions</h3>
+                    <h1>6,730</h1>
+                </div>
+                <i class="fa-solid fa-chart-pie"></i>
+            </div>
+
+        </section>
+
+
+        <!-- Analytics -->
+        <section class="analytics">
+
+            <!-- User Growth Chart -->
+            <div class="chart-card">
+
+                <h2>User Growth</h2>
+
+                <div class="line-chart">
+
+                    <div class="y-labels">
+                        <span>15K</span>
+                        <span>10K</span>
+                        <span>5K</span>
+                        <span>0</span>
+                    </div>
+
+                    <div class="chart-area">
+
+                        <svg viewBox="0 0 500 250"
+                             preserveAspectRatio="none">
+
+                            <defs>
+                                <linearGradient id="areaColor"
+                                x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%"
+                                    stop-color="#248a4b"
+                                    stop-opacity="0.25"/>
+
+                                    <stop offset="100%"
+                                    stop-color="#248a4b"
+                                    stop-opacity="0"/>
+                                </linearGradient>
+                            </defs>
+
+                            <path d="M0 205 L65 180 L125 190
+                            L190 130 L255 155 L320 115
+                            L380 65 L430 85 L500 20
+                            L500 250 L0 250 Z"
+                            fill="url(#areaColor)"/>
+
+                            <polyline
+                            points="0,205 65,180 125,190
+                            190,130 255,155 320,115
+                            380,65 430,85 500,20"
+                            fill="none"
+                            stroke="#368fc1"
+                            stroke-width="5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"/>
+
+                        </svg>
+
+                    </div>
+
+                </div>
+
+                <div class="months">
+                    <span>Jan</span>
+                    <span>Feb</span>
+                    <span>Mar</span>
+                    <span>Apr</span>
+                    <span>May</span>
+                    <span>Jun</span>
+                </div>
+
+            </div>
+
+
+            <!-- Crop Analysis -->
+            <div class="chart-card crop-card">
+
+                <h2>Crop Analysis</h2>
+
+                <div class="pie-chart"></div>
+
+                <div class="legend">
+
+                    <span>
+                        <i class="green"></i> Rice
+                    </span>
+
+                    <span>
+                        <i class="orange"></i> Wheat
+                    </span>
+
+                    <span>
+                        <i class="blue"></i> Tomato
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recent Activity -->
+        <section class="activity">
+
+            <h2>Recent Activity</h2>
+
+            <div class="activity-row">
+                <i class="fa-solid fa-user-plus"></i>
+                <span>New farmer registered</span>
+                <small>Today</small>
+            </div>
+
+            <div class="activity-row">
+                <i class="fa-solid fa-leaf"></i>
+                <span>New crop disease detected</span>
+                <small>Today</small>
+            </div>
+
+            <div class="activity-row">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Crop price prediction completed</span>
+                <small>Yesterday</small>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
