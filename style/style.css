@@ -1,0 +1,345 @@
+
+/* Basic Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f8ef;
+    color: #183d27;
+}
+
+
+/* Main Container */
+
+.container {
+    width: 96%;
+    max-width: 1250px;
+    margin: 20px auto;
+    background-color: white;
+    border: 2px solid #b4d3a4;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 60, 20, 0.15);
+}
+
+
+/* Header */
+
+header {
+    background-color: white;
+    min-height: 75px;
+    padding: 12px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo h2 {
+    color: #147b35;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.leaf {
+    font-size: 30px;
+}
+
+
+/* Navigation */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #263c30;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #16843a;
+}
+
+
+.language select {
+    padding: 7px 12px;
+    border: 1px solid #d6e3d0;
+    border-radius: 20px;
+    background-color: #f7faf5;
+    color: #183d27;
+    cursor: pointer;
+}
+
+
+/* Hero Section */
+
+.hero {
+    min-height: 380px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 50, 20, 0.78),
+            rgba(0, 50, 20, 0.30),
+            rgba(0, 0, 0, 0.05)
+        ),
+        url("images/rice-field.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 45px;
+}
+
+
+/* Hero Content */
+
+.hero-content {
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+
+/* Buttons */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary {
+    background-color: #159b40;
+    color: white;
+    border: 2px solid #159b40;
+}
+
+.secondary {
+    background-color: rgba(0, 60, 20, 0.5);
+    color: white;
+    border: 2px solid white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+
+/* Features Section */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+
+    padding: 18px 22px;
+    background-color: white;
+}
+
+
+/* Feature Cards */
+
+.feature-card {
+    background-color: #f0f8ed;
+    border: 1px solid #e0edda;
+    border-radius: 15px;
+
+    min-height: 130px;
+    padding: 15px 8px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.feature-card:hover {
+    background-color: #dff1dc;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 12px rgba(0, 80, 30, 0.12);
+}
+
+.feature-icon {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.feature-card h3 {
+    color: #145e2c;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* About Section */
+
+.about {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #147b35;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #526456;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #064b28;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 850px) {
+
+    header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        gap: 20px;
+        padding: 10px 0;
+    }
+
+    .features {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero {
+        min-height: 330px;
+        padding: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    header {
+        padding: 12px;
+    }
+
+    nav {
+        gap: 12px;
+        justify-content: space-around;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 22px;
+        background-position: 60% center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .feature-card {
+        min-height: 115px;
+    }
+
+    .language select {
+        padding: 5px;
+    }
+
+}

@@ -1,0 +1,176 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7ef;
+    padding: 25px;
+}
+
+/* Main Section */
+
+.profit-section {
+    width: 100%;
+    background: white;
+    border: 2px solid #b5c9a9;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.profit-section h2 {
+    background: #07552b;
+    color: white;
+    padding: 18px 25px;
+    font-size: 28px;
+}
+
+/* Container */
+
+.profit-container {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 30px;
+}
+
+/* Form */
+
+.profit-form {
+    width: 55%;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+.form-group label {
+    width: 40%;
+    font-size: 20px;
+    font-weight: bold;
+    color: #355b43;
+}
+
+.form-group select,
+.form-group input {
+    width: 60%;
+    padding: 14px;
+    border: 1px solid #d5ddd0;
+    border-radius: 9px;
+    background: #fff;
+    font-size: 17px;
+    color: #344b3b;
+    outline: none;
+}
+
+.form-group select:focus,
+.form-group input:focus {
+    border-color: #16813e;
+}
+
+/* Calculate Button */
+
+.profit-form button {
+    width: 100%;
+    padding: 15px;
+    background: #078032;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.profit-form button:hover {
+    background: #045522;
+}
+
+/* Result Section */
+
+.profit-result {
+    width: 45%;
+    text-align: center;
+    padding: 25px;
+    border: 1px solid #e1e8dc;
+    border-radius: 15px;
+    background: #fcfdfb;
+}
+
+.profit-result h3 {
+    font-size: 27px;
+    color: #244c34;
+}
+
+.profit-result h1 {
+    font-size: 48px;
+    color: #13813d;
+    margin: 20px 0;
+}
+
+/* Bar Chart */
+
+.chart {
+    height: 190px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    gap: 12px;
+    padding: 15px;
+    border-bottom: 2px solid #b8c8b4;
+}
+
+.bar {
+    width: 12%;
+    background: #188b43;
+    border-radius: 5px 5px 0 0;
+    transition: height 0.5s;
+}
+
+.bar:hover {
+    background: #07552b;
+}
+
+.result-message {
+    color: #617465;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .profit-container {
+        flex-direction: column;
+    }
+
+    .profit-form,
+    .profit-result {
+        width: 100%;
+    }
+
+    .form-group label {
+        font-size: 15px;
+    }
+
+    .form-group select,
+    .form-group input {
+        font-size: 15px;
+    }
+
+    .profit-result h1 {
+        font-size: 36px;
+    }
+
+    .profit-section h2 {
+        font-size: 22px;
+    }
+}

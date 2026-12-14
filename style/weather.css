@@ -1,0 +1,277 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f8f0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Main Container */
+
+.main-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Heading */
+
+.main-container h1 {
+    background: #174d20;
+    color: white;
+    padding: 22px 30px;
+    font-size: 30px;
+    border-radius: 15px 15px 0 0;
+}
+
+/* Main Weather Container */
+
+.weather-container {
+    display: flex;
+    gap: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* Left Section */
+
+.weather-left {
+    flex: 2;
+    min-width: 0;
+    padding: 20px;
+    background: #f8fcff;
+    border: 1px solid #e2eaf0;
+    border-radius: 15px;
+}
+
+/* Current Weather */
+
+.current-weather {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 25px 10px 35px;
+}
+
+/* Main Weather Icon */
+
+.weather-icon {
+    font-size: 100px;
+    color: #f6b82e;
+}
+
+/* Temperature */
+
+.temperature {
+    text-align: center;
+}
+
+.temperature h2 {
+    font-size: 58px;
+    color: #102d3b;
+}
+
+.temperature h3 {
+    font-size: 25px;
+    color: #263e4b;
+}
+
+/* Weather Details */
+
+.weather-details {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.weather-details p {
+    font-size: 16px;
+    color: #3d5867;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.weather-details i {
+    color: #2187b7;
+    font-size: 21px;
+}
+
+/* Five Day Forecast */
+
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.forecast-card {
+    text-align: center;
+    padding: 18px 8px;
+    background: white;
+    border: 1px solid #e2eaf0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.forecast-card:hover {
+    background: #edf7e9;
+    transform: translateY(-4px);
+}
+
+.forecast-card h3 {
+    color: #344d5b;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.forecast-card i {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.forecast-card h2 {
+    font-size: 23px;
+    color: #263e4b;
+}
+
+/* Weather Icons */
+
+.sunny {
+    color: #f4b52d;
+}
+
+.cloudy {
+    color: #65a9d0;
+}
+
+.rainy {
+    color: #318ac0;
+}
+
+/* Right Alerts Section */
+
+.alerts-section {
+    flex: 1;
+    min-width: 250px;
+    background: #fffdf7;
+    border: 1px solid #f0e6cf;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* Alert Heading */
+
+.alerts-section h2 {
+    background: #f8e8ca;
+    color: #a34c2b;
+    padding: 18px 10px;
+    font-size: 23px;
+}
+
+/* Alert Content */
+
+.alert-content {
+    padding: 65px 15px;
+}
+
+.alert-content i {
+    font-size: 75px;
+    color: #318448;
+    margin-bottom: 25px;
+}
+
+.alert-content h3 {
+    color: #294d34;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.alert-content p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .weather-container {
+        flex-direction: column;
+    }
+
+    .alerts-section {
+        width: 100%;
+    }
+
+    .alert-content {
+        padding: 35px 15px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .main-container h1 {
+        font-size: 22px;
+        padding: 18px;
+    }
+
+    .weather-container {
+        padding: 12px;
+    }
+
+    .weather-left {
+        padding: 12px;
+    }
+
+    .current-weather {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .weather-icon {
+        font-size: 75px;
+    }
+
+    .temperature h2 {
+        font-size: 45px;
+    }
+
+    .weather-details {
+        align-items: flex-start;
+    }
+
+    .forecast-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .forecast-card h3 {
+        font-size: 14px;
+    }
+
+    .forecast-card i {
+        font-size: 25px;
+    }
+
+    .forecast-card h2 {
+        font-size: 19px;
+    }
+
+}
